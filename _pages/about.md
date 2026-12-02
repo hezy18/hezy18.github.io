@@ -10,7 +10,7 @@ redirect_from:
 
 I am currently a Ph.D. candidate in [THUIR](http://ai.thuir.cn/), Department of Computer Science and Technology at Tsinghua University, Beijing, China. My supervisor is [Prof. Min Zhang](http://www.thuir.cn/group/~mzhang/). My primary research interests include recommender systems, user modeling, multimodal, etc.
 
-I served as a reviewer for KDD'24, Multimedia'26, and a PC Member for the UbiComp'24 and WWW'25 workshop. I'm the T.A. of Tsinghua's undergraduate course "Introduction to Machine Learning."
+I served as a reviewer for KDD, Multimedia, WWW, etc., and a PC Member for the UbiComp'24 and WWW'25 workshop. I'm the T.A. of Tsinghua's undergraduate course "Introduction to Machine Learning."
 
 Education
 ======
@@ -26,6 +26,7 @@ Publications
 | **What Would You Click? Personalized Video Thumbnail Generation with Preference-aware Highlight Retrieval.** [Paper](https://arxiv.org/abs/2607.12882)| 
 | :------ |   
 | ***Zhiyu He***, Zecheng Zhao, Tong Chen, Zi Huang, Yiqun Liu, Min Zhang | 
+| Proceedings of the Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027, CCF-A). |
 
 | **User Immersion-aware Short Video Recommendation.** [Paper](https://dl.acm.org/doi/10.1145/3748303)| 
 | :------ |   
